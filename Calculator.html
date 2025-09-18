@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="Calculator.css">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <div class="container">
+        <div class="inputText">
+            <input type="text" placeholder="0" class="inputValue" id="inputValue">
+        </div>
+        <div class="buttons">
+            <button onclick="removeAll()" class="change">C</button>
+            <button onclick="Delete()" class="change">DEL</button>
+            <button onclick="appendValue('%')" class="change">%</button>
+            <button onclick="appendValue('/')" class="change">/</button>
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button onclick="appendValue('x')" class="change">X</button>
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button onclick="appendValue('-')" class="change">-</button>
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button onclick="appendValue('+')" class="change">+</button>
+            <button onclick="appendValue('0')">0</button>
+            <button onclick="appendValue('.')">.</button>
+            <button onclick="calculate()" class="change equal">=</button>
+        </div>
+    </div>
+
+    <div class="appmenu">
+      <div class="icon">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu">
+        <div class="blue"></div>
+        <div class="orange"></div>
+        <div class="red"></div>
+        <div class="purple"></div>
+        <div class="pink"></div>
+      </div>
+    </div>
+
+
+    <script src="Calculator.js"></script>
+</body>
+</html>

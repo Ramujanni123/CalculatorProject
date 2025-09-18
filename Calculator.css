@@ -1,0 +1,177 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --main-color: #005DD9;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background: #f4f4f4;
+    }
+
+    .container {
+      max-width: 500px;
+      width: 100%;
+      background: white;
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2),
+                  -5px -5px 10px rgba(0, 0, 0, 0.2);
+      border-radius: 10px;
+      padding: 20px 40px;
+      position: relative;
+    }
+
+    .inputText {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+
+    .inputText input {
+      width: 100%;
+      height: 50px;
+      border-radius: 10px;
+      border: 2px solid var(--main-color);
+      outline: none;
+      font-size: 30px;
+      font-weight: 600;
+      text-align: end;
+      padding-right: 20px;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 80px);
+      gap: 10px 30px;
+      justify-content: center;
+    }
+
+    .buttons button {
+      margin-top: 20px;
+      height: 80px;
+      width: 80px;
+      border-radius: 50%;
+      outline: none;
+      border: none;
+      color: var(--main-color);
+      background: #fff;
+      box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .buttons .change {
+      background: var(--main-color);
+      color: white;
+    }
+
+    .buttons .equal {
+      grid-column: span 2;
+      width: 100%;
+      border-radius: 30px;
+      background: var(--main-color);
+      color: white;
+    }
+
+.appmenu {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.icon {
+  display: flex;
+  flex-direction: column;
+  width: 25px;
+  gap: 5px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.icon span {
+  background-color: var(--main-color);
+  height: 5px;
+  width: 100%;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.menu {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #fff;
+  display: flex;
+  gap: 10px;
+  transform: scale(0);
+  transform-origin: top left;
+  transition: 0.3s;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.menu.open {
+  transform: scale(1);
+}
+
+.menu div {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: solid 2px #818181;
+  cursor: pointer;
+}
+
+.menu div:nth-child(1) {
+  background-color: #005DD9;
+}
+
+.menu div:nth-child(2) {
+  background-color: #DF8F12;
+}
+
+.menu div:nth-child(3) {
+  background-color: #E23434;
+}
+
+.menu div:nth-child(4) {
+  background-color: #622AEB;
+}
+
+.menu div:nth-child(5) {
+  background-color: #FF20A1;
+}
+
+
+
+body.blue
+{
+    --main-color: #005DD9;
+}
+
+body.orange
+{
+    --main-color: #DF8F12;
+}
+
+body.red
+{
+    --main-color: #E23434;
+}
+
+body.purple
+{
+    --main-color: #622AEB;   
+}
+
+body.pink
+{
+    --main-color: #FF20A1;   
+}
